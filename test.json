@@ -1,0 +1,25 @@
+{
+  "segments": [
+    {
+      "index": 1,
+      "start": 0,
+      "end": 30,
+      "text": "في عالم الأنمي ده، البطل بيصحى يلاقي نفسه قدام مصير عمره ما كان متوقعه، وكل حاجة حواليه بتتغير في لحظة واحدة.",
+      "extraPrompt": "Emotion: excitement and curiosity, medium-fast pace"
+    },
+    {
+      "index": 2,
+      "start": 30,
+      "end": 60,
+      "text": "بس الصدمة الحقيقية لما يكتشف إن القوة اللي جواه مش نعمة، دي لعنة ممكن تدمّر كل اللي حواليه.",
+      "extraPrompt": "Emotion: tension and seriousness, slightly slower pace"
+    },
+    {
+      "index": 3,
+      "start": 60,
+      "end": 85,
+      "text": "ومن هنا تبدأ الرحلة، معارك، خيانة، وقرارات صعبة هتحدد هو هيبقى بطل… ولا وحش.",
+      "extraPrompt": "Emotion: dramatic and epic, strong confident tone"
+    }
+  ]
+}

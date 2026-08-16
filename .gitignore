@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build & Compile Outputs
+dist/
+dist-electron/
+build/
+out/
+
+# Environment variables and secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*
+!.env.example
+
+# Generated media outputs & temporary files
+*.mp4
+*.mp3
+*.wav
+*.aac
+*.log
+temp/
+exports/
+output/
+*.tmp
+
+# System and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Vite & Node Caches
+node_modules/.vite/
+.eslintcache
